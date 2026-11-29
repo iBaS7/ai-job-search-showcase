@@ -19,7 +19,7 @@ I use the open-source [AI Job Search](https://github.com/ai-job-search-dev/ai-jo
 
 ## Rules I added (see [rules/](rules/))
 
-- **Visa wording needs a negation check.** A keyword hit on "visa sponsorship" is not support; postings often say "we do not offer visa sponsorship". Read the sentence, quote it as evidence, treat conditional wording as unverified.
+- **Visa wording needs a commitment check.** A keyword hit on "visa sponsorship" is not support: the sentence may refuse it or attach a condition. Read it, quote it as evidence, and count only a clear commitment.
 - **Do not volunteer gaps.** Before calling something a gap, search my source documents for evidence. Cover letters stay positive and factual; real gaps are reported to me in chat, not written into the letter.
 - **Never name a tool I did not use.** A claim such as "built with X" appears only if I confirmed it.
 
